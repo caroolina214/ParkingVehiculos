@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|f:\\estudis\\dam\\2n_curs_25-26\\assignatures\\di - desenvolupament d\u0027interficies\\visualstudioprojects\\parkingvehicles\\parkingvehicles\\formtipusvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|solutionrelative:parkingvehicles\\formtipusvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\parkingvehicles\\formtipusvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|solutionrelative:parkingvehicles\\formtipusvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\parkingvehicles\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|solutionrelative:parkingvehicles\\datamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\parkingvehicles\\formvehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|solutionrelative:parkingvehicles\\formvehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\parkingvehicles\\funcdgv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|solutionrelative:parkingvehicles\\funcdgv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\parkingvehicles\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|solutionrelative:parkingvehicles\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\parkingvehicles\\formvehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|solutionrelative:parkingvehicles\\formvehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\parkingvehicles\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A778684-71A9-40DC-B296-14069EBD940A}|ParkingVehicles\\ParkingVehicles.csproj|solutionrelative:parkingvehicles\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataManager.cs",
+              "DocumentMoniker": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\DataManager.cs",
+              "RelativeDocumentMoniker": "ParkingVehicles\\DataManager.cs",
+              "ToolTip": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\DataManager.cs",
+              "RelativeToolTip": "ParkingVehicles\\DataManager.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAIwF8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:37:27.196Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FuncDGV.cs",
+              "DocumentMoniker": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FuncDGV.cs",
+              "RelativeDocumentMoniker": "ParkingVehicles\\FuncDGV.cs",
+              "ToolTip": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FuncDGV.cs",
+              "RelativeToolTip": "ParkingVehicles\\FuncDGV.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwFwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T19:39:12.946Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormPrincipal.cs",
+              "DocumentMoniker": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "ParkingVehicles\\FormPrincipal.cs",
+              "ToolTip": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormPrincipal.cs",
+              "RelativeToolTip": "ParkingVehicles\\FormPrincipal.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwCgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T18:45:36.165Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormPrincipal.cs",
+              "RelativeDocumentMoniker": "ParkingVehicles\\FormPrincipal.cs",
+              "ToolTip": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ParkingVehicles\\FormPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T18:18:07.769Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormVehicles.cs",
+              "DocumentMoniker": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormVehicles.cs",
+              "RelativeDocumentMoniker": "ParkingVehicles\\FormVehicles.cs",
+              "ToolTip": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormVehicles.cs",
+              "RelativeToolTip": "ParkingVehicles\\FormVehicles.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAkwK4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T19:40:26.52Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormVehicles.cs [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormVehicles.cs",
+              "RelativeDocumentMoniker": "ParkingVehicles\\FormVehicles.cs",
+              "ToolTip": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormVehicles.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ParkingVehicles\\FormVehicles.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T18:41:41.235Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormTipusVehicle.cs [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormTipusVehicle.cs",
+              "RelativeDocumentMoniker": "ParkingVehicles\\FormTipusVehicle.cs",
+              "ToolTip": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormTipusVehicle.cs [Dise\u00F1o]",
+              "RelativeToolTip": "ParkingVehicles\\FormTipusVehicle.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T21:38:25.197Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormTipusVehicle.cs",
+              "DocumentMoniker": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormTipusVehicle.cs",
+              "RelativeDocumentMoniker": "ParkingVehicles\\FormTipusVehicle.cs",
+              "ToolTip": "F:\\ESTUDIS\\DAM\\2n_CURS_25-26\\Assignatures\\DI - Desenvolupament d\u0027interficies\\VisualStudioProjects\\ParkingVehicles\\ParkingVehicles\\FormTipusVehicle.cs",
+              "RelativeToolTip": "ParkingVehicles\\FormTipusVehicle.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAqwJMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T23:50:17.477Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

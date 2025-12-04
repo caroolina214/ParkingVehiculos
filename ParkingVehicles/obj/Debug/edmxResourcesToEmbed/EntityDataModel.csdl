@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="ParkingModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="TiposVehiculo">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nombre" Type="String" MaxLength="100" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="TarifaHora" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <NavigationProperty Name="Vehiculos" Relationship="Self.FK__Vehiculos__TipoV__267ABA7A" FromRole="TiposVehiculo" ToRole="Vehiculos" />
+  </EntityType>
+  <EntityType Name="Vehiculos">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Matricula" Type="String" MaxLength="15" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="Marca" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Modelo" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="TipoVehiculoId" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="TiposVehiculo" Relationship="Self.FK__Vehiculos__TipoV__267ABA7A" FromRole="Vehiculos" ToRole="TiposVehiculo" />
+  </EntityType>
+  <Association Name="FK__Vehiculos__TipoV__267ABA7A">
+    <End Role="TiposVehiculo" Type="Self.TiposVehiculo" Multiplicity="1" />
+    <End Role="Vehiculos" Type="Self.Vehiculos" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TiposVehiculo">
+        <PropertyRef Name="Id" />
+      </Principal>
+      <Dependent Role="Vehiculos">
+        <PropertyRef Name="TipoVehiculoId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="ParkingEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="TiposVehiculo" EntityType="Self.TiposVehiculo" />
+    <EntitySet Name="Vehiculos" EntityType="Self.Vehiculos" />
+    <AssociationSet Name="FK__Vehiculos__TipoV__267ABA7A" Association="Self.FK__Vehiculos__TipoV__267ABA7A">
+      <End Role="TiposVehiculo" EntitySet="TiposVehiculo" />
+      <End Role="Vehiculos" EntitySet="Vehiculos" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
